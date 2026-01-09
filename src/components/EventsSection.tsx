@@ -11,15 +11,19 @@ interface EventCardProps {
 const EventCard = ({ icon, title, description, colorClass, delay }: EventCardProps) => {
   return (
     <div
-      className={`animate-slide-up opacity-0 ${delay} glass-card p-6 rounded-2xl group hover:scale-105 transition-all duration-300 cursor-pointer`}
+      className={`animate-slide-up opacity-0 ${delay} glass-card p-4 md:p-6 rounded-xl md:rounded-2xl group hover:scale-[1.02] md:hover:scale-105 transition-all duration-300 cursor-pointer`}
     >
-      <div className={`w-14 h-14 rounded-xl flex items-center justify-center mb-4 ${colorClass}`}>
-        {icon}
+      <div className="flex items-start gap-4 md:flex-col">
+        <div className={`w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center flex-shrink-0 ${colorClass} group-hover:scale-110 transition-transform`}>
+          {icon}
+        </div>
+        <div>
+          <h3 className="font-display text-lg md:text-xl font-bold text-foreground mb-1 md:mb-2 group-hover:text-primary transition-colors tracking-wide">
+            {title}
+          </h3>
+          <p className="text-xs md:text-sm text-muted-foreground font-accent leading-relaxed">{description}</p>
+        </div>
       </div>
-      <h3 className="font-display text-lg font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-        {title}
-      </h3>
-      <p className="text-sm text-muted-foreground">{description}</p>
     </div>
   );
 };
@@ -27,62 +31,59 @@ const EventCard = ({ icon, title, description, colorClass, delay }: EventCardPro
 const EventsSection = () => {
   const events = [
     {
-      icon: <Code className="w-7 h-7 text-primary" />,
+      icon: <Code className="w-6 h-6 md:w-7 md:h-7 text-primary" />,
       title: "Technical Events",
-      description: "Coding competitions, hackathons, technical quizzes, paper presentations, and project exhibitions.",
+      description: "Coding, hackathons, quizzes, paper presentations & project exhibitions.",
       colorClass: "bg-primary/20",
     },
     {
-      icon: <Gamepad2 className="w-7 h-7 text-glow-magenta" />,
-      title: "Non-Technical Events",
-      description: "Creative challenges, treasure hunts, photography contests, and fun-filled gaming competitions.",
+      icon: <Gamepad2 className="w-6 h-6 md:w-7 md:h-7 text-glow-magenta" />,
+      title: "Non-Technical",
+      description: "Creative challenges, treasure hunts, photography & gaming competitions.",
       colorClass: "bg-glow-magenta/20",
     },
     {
-      icon: <Music className="w-7 h-7 text-glow-gold" />,
+      icon: <Music className="w-6 h-6 md:w-7 md:h-7 text-glow-gold" />,
       title: "DJ Night",
-      description: "Experience an electrifying night with top DJs spinning the hottest tracks. Dance the night away!",
+      description: "Electrifying night with top DJs spinning the hottest tracks!",
       colorClass: "bg-glow-gold/20",
     },
     {
-      icon: <Mic2 className="w-7 h-7 text-secondary" />,
-      title: "Super Singer Concert",
-      description: "Live performances by celebrity singers. An unforgettable musical extravaganza awaits you.",
+      icon: <Mic2 className="w-6 h-6 md:w-7 md:h-7 text-secondary" />,
+      title: "Super Singer",
+      description: "Live performances by celebrity singers. Musical magic awaits!",
       colorClass: "bg-secondary/20",
     },
     {
-      icon: <TrendingUp className="w-7 h-7 text-green-400" />,
+      icon: <TrendingUp className="w-6 h-6 md:w-7 md:h-7 text-green-400" />,
       title: "Rise and Fall",
-      description: "The ultimate strategy game where fortunes change in seconds. Test your wit and timing!",
+      description: "Ultimate strategy game where fortunes change in seconds!",
       colorClass: "bg-green-400/20",
     },
     {
-      icon: <Users className="w-7 h-7 text-orange-400" />,
+      icon: <Users className="w-6 h-6 md:w-7 md:h-7 text-orange-400" />,
       title: "Cultural Shows",
-      description: "Traditional dances, fashion shows, drama performances, and spectacular cultural displays.",
+      description: "Traditional dances, fashion shows & spectacular performances.",
       colorClass: "bg-orange-400/20",
     },
   ];
 
   return (
-    <section id="events" className="py-20 relative overflow-hidden">
-      {/* Background */}
+    <section id="events" className="py-16 md:py-20 relative overflow-hidden">
       <div className="absolute inset-0 bg-grid opacity-20" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-glow-cyan/5 rounded-full blur-[150px]" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 md:w-96 h-64 md:h-96 bg-glow-cyan/5 rounded-full blur-[120px] md:blur-[150px]" />
 
-      <div className="container relative z-10">
-        {/* Section header */}
-        <div className="text-center mb-16">
-          <h2 className="animate-slide-up opacity-0 font-display text-4xl md:text-5xl font-bold mb-4">
+      <div className="container relative z-10 px-4">
+        <div className="text-center mb-10 md:mb-16">
+          <h2 className="animate-slide-up opacity-0 font-display text-4xl sm:text-5xl md:text-6xl font-bold mb-3 md:mb-4 tracking-wider">
             Event <span className="gradient-text">Highlights</span>
           </h2>
-          <p className="animate-slide-up opacity-0 delay-100 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Two days packed with excitement, learning, and entertainment. Something for everyone!
+          <p className="animate-slide-up opacity-0 delay-100 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto font-accent">
+            Two days packed with excitement, learning & entertainment!
           </p>
         </div>
 
-        {/* Event grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 max-w-5xl mx-auto">
           {events.map((event, index) => (
             <EventCard
               key={index}
