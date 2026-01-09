@@ -53,6 +53,53 @@
     --shadow-glow-magenta: 0 0 30px hsl(320 100% 60% / 0.4);
     --shadow-glow-gold: 0 0 30px hsl(45 100% 60% / 0.4);
   }
+
+  .light {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 187 100% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 320 80% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 222 20% 40%;
+
+    --accent: 45 100% 50%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 85%;
+    --input: 220 13% 91%;
+    --ring: 187 100% 40%;
+
+    /* Custom vivugam tokens - light mode */
+    --glow-cyan: 187 100% 40%;
+    --glow-magenta: 320 80% 50%;
+    --glow-gold: 45 100% 50%;
+    --glass: 0 0% 100%;
+    --glass-border: 220 13% 85%;
+
+    /* Gradients - light mode */
+    --gradient-primary: linear-gradient(135deg, hsl(187 100% 40%), hsl(320 80% 50%));
+    --gradient-gold: linear-gradient(135deg, hsl(45 100% 50%), hsl(35 100% 45%));
+    --gradient-dark: linear-gradient(180deg, hsl(210 40% 98%), hsl(210 40% 96%));
+
+    /* Shadows - light mode */
+    --shadow-glow-cyan: 0 0 30px hsl(187 100% 40% / 0.3);
+    --shadow-glow-magenta: 0 0 30px hsl(320 80% 50% / 0.3);
+    --shadow-glow-gold: 0 0 30px hsl(45 100% 50% / 0.3);
+  }
 }
 
 @layer base {
