@@ -1,4 +1,4 @@
-import { Code, Gamepad2, Music, Mic2, TrendingUp, Users } from "lucide-react";
+import { Code, Gamepad2, Music, Mic2, Bike, Users } from "lucide-react";
 
 interface EventCardProps {
   icon: React.ReactNode;
@@ -55,11 +55,11 @@ const EventsSection = () => {
       colorClass: "bg-secondary/20",
     },
     {
-      icon: <TrendingUp className="w-6 h-6 md:w-7 md:h-7 text-green-400" />,
-      title: "Rise and Fall",
-      description: "Ultimate strategy game where fortunes change in seconds!",
-      colorClass: "bg-green-400/20",
-    },
+  icon: <Bike className="w-6 h-6 md:w-7 md:h-7 text-red-400" />,
+  title: "Bike Stunt",
+  description: "High-speed stunt racing where balance, timing, and courage decide everything.",
+  colorClass: "bg-red-400/20",
+},
     {
       icon: <Users className="w-6 h-6 md:w-7 md:h-7 text-orange-400" />,
       title: "Cultural Shows",

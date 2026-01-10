@@ -18,10 +18,10 @@ const HeroSection = () => {
       <div className="container relative z-10 px-4 py-16 md:py-20 text-center">
         {/* Badge */}
         <div className="animate-slide-up opacity-0 mb-4 md:mb-6">
-          <span className="inline-flex items-center gap-2 px-3 md:px-4 py-1.5 md:py-2 rounded-full glass-card text-xs md:text-sm font-accent font-medium text-primary">
+          {/* <span className="inline-flex items-center gap-2 px-3 md:px-4 py-1.5 md:py-2 rounded-full glass-card text-xs md:text-sm font-accent font-medium text-primary">
             <Sparkles className="w-3 h-3 md:w-4 md:h-4" />
             GBU '26 Presents
-          </span>
+          </span> */}
         </div>
 
         {/* Main Title */}
