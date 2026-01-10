@@ -88,6 +88,18 @@ export default {
           "0%": { transform: "rotateX(90deg)", opacity: "0" },
           "100%": { transform: "rotateX(0deg)", opacity: "1" },
         },
+        "fade-in-up": {
+          "0%": { opcode: "0", transform: "translateY(20px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        "scale-in": {
+          "0%": { opacity: "0", transform: "scale(0.9)" },
+          "100%": { opacity: "1", transform: "scale(1)" },
+        },
+        "pulse-glow": {
+          "0%, 100%": { opacity: "1", filter: "brightness(1)" },
+          "50%": { opacity: "0.8", filter: "brightness(1.2)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -96,8 +108,14 @@ export default {
         float: "float 3s ease-in-out infinite",
         "flip-top": "flip-top 0.3s ease-in forwards",
         "flip-bottom": "flip-bottom 0.3s ease-out 0.15s forwards",
+        "fade-in-up": "fade-in-up 0.8s ease-out forwards",
+        "scale-in": "scale-in 0.5s ease-out forwards",
+        "pulse-glow": "pulse-glow 2s infinite",
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    require("tailwindcss-animate")
+  ],
 } satisfies Config;

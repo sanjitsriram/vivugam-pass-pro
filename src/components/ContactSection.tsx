@@ -1,17 +1,18 @@
 import { Phone, MessageCircle, Mail, Instagram, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ScrollReveal from "./ScrollReveal";
 
 const ContactSection = () => {
   const contacts = [
     {
-      name: "Student Coordinator",
-      phone: "+91 98765 43210",
-      whatsapp: "919876543210",
+      name: "Vivugam Coordinator",
+      phone: "+91 80125 06076",
+      whatsapp: "918012506076",
     },
     {
-      name: "Event Manager",
-      phone: "+91 98765 43211",
-      whatsapp: "919876543211",
+      name: "Vivugam Coordinator",
+      phone: "+91 80563 51444",
+      whatsapp: "918056351444",
     },
   ];
 
@@ -22,21 +23,26 @@ const ContactSection = () => {
 
       <div className="container relative z-10 px-4">
         <div className="text-center mb-10 md:mb-12">
-          <h2 className="animate-slide-up opacity-0 font-display text-4xl sm:text-5xl md:text-6xl font-bold mb-3 md:mb-4 tracking-wider">
-            Get in <span className="gradient-text">Touch</span>
-          </h2>
-          <p className="animate-slide-up opacity-0 delay-100 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto font-accent">
-            Have questions? We're here to help!
-          </p>
+          <ScrollReveal>
+            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold mb-3 md:mb-4 tracking-wider">
+              Get in <span className="gradient-text">Touch</span>
+            </h2>
+          </ScrollReveal>
+          <ScrollReveal delay="100ms">
+            <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto font-accent">
+              Have questions? We're here to help!
+            </p>
+          </ScrollReveal>
         </div>
 
         <div className="max-w-4xl mx-auto">
           {/* Contact cards */}
           <div className="grid gap-3 md:gap-6 sm:grid-cols-2 mb-6 md:mb-12">
             {contacts.map((contact, index) => (
-              <div
+              <ScrollReveal
                 key={index}
-                className={`animate-slide-up opacity-0 delay-${(index + 2) * 100} glass-card p-4 md:p-6 rounded-xl md:rounded-2xl`}
+                delay={`${(index + 2) * 100}ms`}
+                className={`glass-card p-4 md:p-6 rounded-xl md:rounded-2xl`}
               >
                 <h3 className="font-display text-lg md:text-xl font-bold text-foreground mb-3 md:mb-4 tracking-wide">
                   {contact.name}
@@ -59,12 +65,12 @@ const ContactSection = () => {
                     <span>WhatsApp</span>
                   </a>
                 </div>
-              </div>
+              </ScrollReveal>
             ))}
           </div>
 
           {/* Email and social */}
-          <div className="animate-slide-up opacity-0 delay-400 glass-card p-5 md:p-8 rounded-xl md:rounded-2xl text-center">
+          <ScrollReveal delay="400ms" className="glass-card p-5 md:p-8 rounded-xl md:rounded-2xl text-center">
             <h3 className="font-display text-lg md:text-xl font-bold text-foreground mb-4 md:mb-6 tracking-wide">
               Connect With Us
             </h3>
@@ -97,10 +103,10 @@ const ContactSection = () => {
                 Telegram
               </Button>
             </div>
-          </div>
+          </ScrollReveal>
         </div>
       </div>
-    </section>
+    </section >
   );
 };
 

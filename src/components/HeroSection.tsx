@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Calendar, MapPin, Sparkles, Ticket, ChevronDown } from "lucide-react";
 import CountdownTimer from "@/components/CountdownTimer";
 
+
 const HeroSection = () => {
   const scrollToRegistration = () => {
     document.getElementById("registration")?.scrollIntoView({ behavior: "smooth" });
@@ -25,7 +26,7 @@ const HeroSection = () => {
         </div>
 
         {/* Main Title */}
-        <h1 className="animate-slide-up opacity-0 delay-100 font-display text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-black mb-2 md:mb-4 tracking-wider">
+        <h1 className="animate-fade-in-up opacity-0 delay-100 font-display text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-black mb-2 md:mb-4 tracking-wider">
           <span className="gradient-text drop-shadow-2xl">VIVUGAM</span>
           <span className="text-foreground"> '26</span>
         </h1>
@@ -47,14 +48,16 @@ const HeroSection = () => {
           </div>
         </div>
 
+
+
         {/* Countdown Timer */}
-        <div className="animate-slide-up opacity-0 delay-350 mb-8 md:mb-10">
+        <div className="animate-scale-in opacity-0 delay-350 mb-8 md:mb-10">
           <p className="text-xs sm:text-sm font-accent text-muted-foreground mb-3 uppercase tracking-widest">Event Starts In</p>
           <CountdownTimer />
         </div>
 
         {/* CTA Buttons - Mobile Optimized */}
-        <div className="animate-slide-up opacity-0 delay-400 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-center sm:gap-4 px-4 sm:px-0">
+        <div className="animate-fade-in-up opacity-0 delay-400 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-center sm:gap-4 px-4 sm:px-0">
           <Button variant="hero" size="xl" onClick={scrollToRegistration} className="w-full sm:w-auto text-base md:text-lg group">
             <Ticket className="w-4 h-4 md:w-5 md:h-5 mr-2 group-hover:animate-bounce" />
             Get Your Pass

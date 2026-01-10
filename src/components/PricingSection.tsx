@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Check, Star, Crown, Zap, ArrowRight } from "lucide-react";
+import ScrollReveal from "./ScrollReveal";
 
 const GOOGLE_FORM_BASE = "https://docs.google.com/forms/d/e/1FAIpQLSd_hDEdy-4XwfzV_QrjYSwvCl2VP_w4zVx-7XzlcBLm9gZbdw/viewform";
 
@@ -35,7 +36,7 @@ const PricingCard = ({
   delay,
 }: PricingCardProps) => {
   return (
-    <div className={`animate-scale-in opacity-0 ${delay} relative group`}>
+    <div className={`relative group h-full`}>
       {popular && (
         <div className="absolute -top-3 left-1/2 -translate-x-1/2 z-10">
           <span className="bg-gradient-to-r from-glow-gold to-amber-500 text-background px-3 md:px-4 py-1 rounded-full text-xs md:text-sm font-accent font-bold uppercase tracking-wider whitespace-nowrap">
@@ -119,8 +120,8 @@ const PricingSection = () => {
       icon: <Star className="w-6 h-6 md:w-8 md:h-8 text-background" />,
       features: [
         "All Basic Benefits",
-        "DJ Night Access",
-        "Priority Event Entry",
+        "A Day Night Access",
+        "ALL Department Event Entry",
         "Exclusive Merchandise",
       ],
       popular: true,
@@ -135,9 +136,10 @@ const PricingSection = () => {
       icon: <Crown className="w-6 h-6 md:w-8 md:h-8 text-secondary" />,
       features: [
         "All Plus Benefits",
+        "DJ Night Access",
         "Super Singer Concert",
-        "VIP Seating",
-        "Backstage Access",
+        "All Department Event Entry",
+
       ],
       glowClass: "glow-magenta",
       borderClass: "border-glass-border hover:border-secondary/50",
@@ -153,38 +155,45 @@ const PricingSection = () => {
 
       <div className="container relative z-10 px-4">
         <div className="text-center mb-10 md:mb-16">
-          <h2 className="animate-slide-up opacity-0 font-display text-4xl sm:text-5xl md:text-6xl font-bold mb-3 md:mb-4 tracking-wider">
-            <span className="gradient-text">Choose Your</span> Pass
-          </h2>
-          <p className="animate-slide-up opacity-0 delay-100 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto font-accent">
-            Select the perfect pass for your VIVUGAM experience
-          </p>
+          <ScrollReveal>
+            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold mb-3 md:mb-4 tracking-wider">
+              <span className="gradient-text">Choose Your</span> Pass
+            </h2>
+          </ScrollReveal>
+          <ScrollReveal delay="100ms">
+            <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto font-accent">
+              Select the perfect pass for your VIVUGAM experience
+            </p>
+          </ScrollReveal>
         </div>
 
         <div className="grid gap-4 md:gap-8 md:grid-cols-3 max-w-5xl mx-auto">
           {pricingPlans.map((plan, index) => (
-            <PricingCard
-              key={index}
-              {...plan}
-              delay={`delay-${(index + 1) * 100}`}
-            />
+            <ScrollReveal key={index} delay={`${(index + 1) * 100}ms`} className="h-full">
+              <PricingCard
+                {...plan}
+                delay="0ms" // Internal delay handled by ScrollReveal
+              />
+            </ScrollReveal>
           ))}
         </div>
 
-        <div className="animate-slide-up opacity-0 delay-500 mt-10 md:mt-16 flex flex-wrap items-center justify-center gap-4 md:gap-8 text-muted-foreground font-accent text-sm">
-          <div className="flex items-center gap-2">
-            <Check className="w-4 h-4 md:w-5 md:h-5 text-primary" />
-            <span>Secure Payment</span>
+        <ScrollReveal delay="300ms">
+          <div className="mt-10 md:mt-16 flex flex-wrap items-center justify-center gap-4 md:gap-8 text-muted-foreground font-accent text-sm">
+            <div className="flex items-center gap-2">
+              <Check className="w-4 h-4 md:w-5 md:h-5 text-primary" />
+              <span>Secure Payment</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Check className="w-4 h-4 md:w-5 md:h-5 text-primary" />
+              <span>Instant Confirmation</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Check className="w-4 h-4 md:w-5 md:h-5 text-primary" />
+              <span>Easy Refunds</span>
+            </div>
           </div>
-          <div className="flex items-center gap-2">
-            <Check className="w-4 h-4 md:w-5 md:h-5 text-primary" />
-            <span>Instant Confirmation</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <Check className="w-4 h-4 md:w-5 md:h-5 text-primary" />
-            <span>Easy Refunds</span>
-          </div>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );
