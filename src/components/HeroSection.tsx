@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Calendar, MapPin, Sparkles, Ticket, ChevronDown } from "lucide-react";
+import CountdownTimer from "@/components/CountdownTimer";
 
 const HeroSection = () => {
   const scrollToRegistration = () => {
@@ -44,6 +45,12 @@ const HeroSection = () => {
             <MapPin className="w-4 h-4 md:w-5 md:h-5 text-secondary" />
             <span className="text-sm md:text-lg font-accent font-medium">Madurai</span>
           </div>
+        </div>
+
+        {/* Countdown Timer */}
+        <div className="animate-slide-up opacity-0 delay-350 mb-8 md:mb-10">
+          <p className="text-xs sm:text-sm font-accent text-muted-foreground mb-3 uppercase tracking-widest">Event Starts In</p>
+          <CountdownTimer />
         </div>
 
         {/* CTA Buttons - Mobile Optimized */}
