@@ -1,4 +1,3 @@
-
 import { ArrowLeft, Music, Camera, Zap } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -37,13 +36,6 @@ const galleryItems = [
         category: "Cultural",
         image: "https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?q=80&w=1000&auto=format&fit=crop",
         size: "tall"
-    },
-    {
-        id: 6,
-        title: "Bike Stunt",
-        category: "Action",
-        image: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1000&auto=format&fit=crop",
-        size: "wide"
     }
 ];
 

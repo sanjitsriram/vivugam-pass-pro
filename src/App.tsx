@@ -8,6 +8,8 @@ import NotFound from "./pages/NotFound";
 import TechnicalEvents from "./pages/TechnicalEvents";
 import NonTechnicalEvents from "./pages/NonTechnicalEvents";
 import GalleryEvents from "./pages/GalleryEvents";
+import BikeStuntPage from "./pages/BikeStuntPage";
+import BandPage from "./pages/BandPage";
 import ScrollToHash from "./components/ScrollToHash";
 
 const queryClient = new QueryClient();
@@ -24,6 +26,8 @@ const App = () => (
           <Route path="/events/technical" element={<TechnicalEvents />} />
           <Route path="/events/non-technical" element={<NonTechnicalEvents />} />
           <Route path="/events/gallery" element={<GalleryEvents />} />
+          <Route path="/events/gallery/bike-stunt" element={<BikeStuntPage />} />
+          <Route path="/events/gallery/band" element={<BandPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

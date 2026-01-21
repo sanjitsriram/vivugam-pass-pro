@@ -1,24 +1,30 @@
 import { Music, Mic, Star, Sparkles } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
+import act1 from "../assets/act1.jpeg";
+import danc2 from "../assets/danc2.jpeg";
+import dj from "../assets/dj.jpeg";
+import michael from "../assets/WhatsApp Image 2026-01-21 at 19.00.48.jpeg";
+import kpy from "../assets/kpy.jpeg";
+import super1 from "../assets/super1.jpeg";
 
 const guests = {
     day1: [
         {
             name: "Michael Deva",
             role: "Dancer",
-            image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop", // Placeholder: Musician/Concert vibe
+            image: michael,
             tag: "Live Performance"
         },
         {
             name: "DJ VVN",
             role: "Pro DJ",
-            image: "https://images.unsplash.com/photo-1571266028243-3716f02d2d2e?q=80&w=1000&auto=format&fit=crop", // Placeholder: DJ Deck
+            image: dj,
             tag: "Live Mix"
         },
         {
             name: "Gowri Nayana",
             role: "Dancer",
-            image: "https://images.unsplash.com/photo-1516280440614-6697288d5d38?q=80&w=1000&auto=format&fit=crop", // Placeholder: Singer
+            image: danc2,
             tag: "Live Performance"
         }
     ],
@@ -26,19 +32,19 @@ const guests = {
         {
             name: "KPY Amudhavanan",
             role: "Comedian / Artist",
-            image: "https://images.unsplash.com/photo-1525926477800-7a3be58cb72b?q=80&w=1000&auto=format&fit=crop", // Placeholder: Stage Perf
+            image: kpy,
             tag: "Variety Show"
         },
         {
             name: "John Jerome & Jeevitha ",
             role: "Super Singer ",
-            image: "https://images.unsplash.com/photo-1520697925232-a567c9c0631e?q=80&w=1000&auto=format&fit=crop", // Placeholder: Male Singer
+            image: super1,
             tag: "Star Performer"
         },
         {
             name: "Darwin",
             role: "Actor",
-            image: "https://images.unsplash.com/photo-1514525253440-b393452e8d26?q=80&w=1000&auto=format&fit=crop", // Placeholder: Duo/Perf
+            image: act1,
             tag: "Live "
         }
     ]

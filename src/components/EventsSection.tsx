@@ -74,14 +74,14 @@ const EventsSection = () => {
       title: "Bike Stunt",
       description: "High-speed stunt racing where balance, timing, and courage decide everything.",
       colorClass: "bg-red-400/20",
-      link: "/events/gallery"
+      link: "/events/gallery/bike-stunt"
     },
     {
       icon: <Users className="w-6 h-6 md:w-7 md:h-7 text-orange-400" />,
-      title: "Cultural Shows",
-      description: "Traditional dances, fashion shows & spectacular performances.",
+      title: "Band",
+      description: "Live musical performance.",
       colorClass: "bg-orange-400/20",
-      link: "/events/gallery"
+      link: "/events/gallery/band"
     },
   ];
 
