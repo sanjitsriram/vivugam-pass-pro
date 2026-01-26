@@ -7,6 +7,8 @@ const departments = [
     { id: "ece", label: "ECE" },
     { id: "eee", label: "EEE" },
     { id: "civil", label: "Civil" },
+    { id: "mech", label: "Mech" },
+    { id: "sh", label: "S & H" },
     { id: "mba", label: "MBA" },
 ];
 
@@ -59,11 +61,49 @@ const eventsData = {
             type: "Fun"
         }
     ],
-    mba: []
+    mech: [
+        {
+            title: "Pick and Talk",
+            category: "Non Technical",
+            description: "Participants pick a topic from the lot on the spot and express their ideas clearly, confidently, and creatively.",
+            faculty: "Mr. K. Sudarsun AP / MECH",
+            student: "Student Coordinators",
+            type: "Speaking"
+        }
+    ],
+    sh: [
+        {
+            title: "Logic teaser",
+            category: "Non Technical",
+            description: "A fun and challenging event to test your logical reasoning and problem-solving skills with tricky teasers.",
+            faculty: "Faculty In-Charge",
+            student: "Student Coordinators",
+            type: "Logic"
+        }
+    ],
+    mba: [
+        {
+            title: "Trail of Titans",
+            category: "Non Technical",
+            description: "A strategic event testing leadership and management skills through various challenges.",
+            faculty: "Faculty In-Charge",
+            student: "Student Coordinators",
+            type: "Management"
+        },
+        {
+            title: "Squad Wars",
+            category: "Non Technical",
+            description: "A team-based competition involving fun and coordination tasks.",
+            faculty: "Faculty In-Charge",
+            student: "Student Coordinators",
+            type: "Team"
+        }
+    ]
 };
 
 interface Event {
-    name: string;
+    title: string;
+    category: string;
     description: string;
     faculty: string;
     student: string;

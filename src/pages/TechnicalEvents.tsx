@@ -9,6 +9,8 @@ const departments = [
     { id: "ece", label: "ECE", color: "from-orange-500 to-red-500" },
     { id: "eee", label: "EEE", color: "from-yellow-400 to-orange-500" },
     { id: "civil", label: "Civil", color: "from-green-500 to-emerald-600" },
+    { id: "mech", label: "Mech", color: "from-slate-500 to-gray-500" },
+    { id: "sh", label: "S & H", color: "from-indigo-500 to-violet-500" },
     { id: "mba", label: "MBA", color: "from-purple-500 to-pink-500" },
 ];
 
@@ -101,6 +103,42 @@ const eventsData = {
             type: "Treasure Hunt"
         }
     ],
+    mech: [
+        {
+            title: "Brainy Fighters",
+            category: "Technical",
+            description: "Brainy Fighters: a quiz competition testing mechanical engineering knowledge and skills.",
+            faculty: "Faculty In-Charge",
+            student: "Student Coordinators",
+            type: "Quiz"
+        },
+        {
+            title: "Draftathon",
+            category: "Technical",
+            description: "CAD competition tests AutoCAD skills through 2D/3D model creation.",
+            faculty: "Faculty In-Charge",
+            student: "Student Coordinators",
+            type: "Design"
+        }
+    ],
+    sh: [
+        {
+            title: "Picture Puzzle",
+            category: "Technical",
+            description: "A visual reasoning challenge where participants solve puzzles based on images and patterns.",
+            faculty: "Faculty In-Charge",
+            student: "Student Coordinators",
+            type: "Puzzle"
+        },
+        {
+            title: "Timeline to techline",
+            category: "Technical",
+            description: "A chronological challenge connecting historical technology to modern advancements.",
+            faculty: "Faculty In-Charge",
+            student: "Student Coordinators",
+            type: "Timeline"
+        }
+    ],
     mba: [
         {
             title: "BizQuest",
@@ -130,7 +168,8 @@ const eventsData = {
 };
 
 interface Event {
-    name: string;
+    title: string;
+    category: string;
     description: string;
     faculty: string;
     student: string;
